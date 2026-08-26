@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ titulo }}</title>
+</head>
+<body>
+
+    <h1>{{ titulo }}</h1>
+
+    {% if aluno %}
+        <form method="POST" action="{% url 'editar_aluno' aluno.pk %}">
+    {% else %}
+        <form method="POST" action="{% url 'criar_aluno' %}">
+    {% endif %}
+
+        {% csrf_token %}
+
+        <p>
+            <label for="nome">Nome:</label><br>
+            <input
+                type="text"
+                id="nome"
+                name="nome"
+                value="{{ aluno.nome|default:'' }}"
+                required
+            >
+        </p>
+
+        <p>
+            <label for="curso">Curso:</label><br>
+            <input
+                type="text"
+                id="curso"
+                name="curso"
+                value="{{ aluno.curso|default:'' }}"
+                required
+            >
+        </p>
+
+        <p>
+            <label for="bio">Bio:</label><br>
+            <textarea
+                id="bio"
+                name="bio"
+                rows="5"
+                cols="40"
+            >{{ aluno.bio|default:'' }}</textarea>
+        </p>
+
+        <button type="submit">Salvar</button>
+
+    </form>
+
+    <br>
+
+    <a href="{% url 'listar_alunos' %}">
+        Voltar para lista
+    </a>
+
+</body>
+</html>

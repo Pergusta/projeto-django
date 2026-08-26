@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Lista de Alunos</title>
+</head>
+<body>
+
+    <h1>Lista de Alunos</h1>
+
+    <a href="{% url 'criar_aluno' %}">Cadastrar novo aluno</a>
+
+    <hr>
+
+    {% if alunos %}
+        {% for aluno in alunos %}
+            <div>
+                <h2>{{ aluno.nome }}</h2>
+
+                <p><strong>Curso:</strong> {{ aluno.curso }}</p>
+
+                <p><strong>Bio:</strong> {{ aluno.bio }}</p>
+
+                <a href="{% url 'editar_aluno' aluno.pk %}">
+                    Editar
+                </a>
+
+                <a href="{% url 'excluir_aluno' aluno.pk %}">
+                    Excluir
+                </a>
+            </div>
+
+            <hr>
+        {% endfor %}
+    {% else %}
+        <p>Nenhum aluno cadastrado.</p>
+    {% endif %}
+
+</body>
+</html>

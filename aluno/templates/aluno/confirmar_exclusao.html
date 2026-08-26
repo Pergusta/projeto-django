@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Excluir Aluno</title>
+</head>
+<body>
+
+    <h1>Confirmar exclusão</h1>
+
+    <p>
+        Tem certeza que deseja excluir o aluno
+        <strong>{{ aluno.nome }}</strong>?
+    </p>
+
+    <p>
+        <strong>Curso:</strong> {{ aluno.curso }}
+    </p>
+
+    <form method="POST" action="{% url 'excluir_aluno' aluno.pk %}">
+        {% csrf_token %}
+
+        <button type="submit">
+            Sim, excluir
+        </button>
+
+        <a href="{% url 'listar_alunos' %}">
+            Cancelar
+        </a>
+    </form>
+
+</body>
+</html>
