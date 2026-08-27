@@ -92,7 +92,12 @@ Melhorar o layout do template HTML.
 Adicionar autenticação e permissões.
 Projeto Django core com app aluno.
 
+## Documentação visual
 <img width="1365" height="767" alt="Screenshot_3" src="https://github.com/user-attachments/assets/14caaa0a-ca4a-4f9d-9a39-d20071b7567c" />
 <img width="1365" height="767" alt="Screenshot_2" src="https://github.com/user-attachments/assets/c7d14669-97d4-43cb-aaea-1546968a52b1" />
 <img width="1365" height="767" alt="Screenshot_1" src="https://github.com/user-attachments/assets/6cf46345-45cb-41d8-8568-0b5399c426e2" />
 <img width="1365" height="767" alt="Screenshot_4" src="https://github.com/user-attachments/assets/c3ef3594-93bc-4952-94f7-e051b80da48d" />
+<img width="1365" height="727" alt="Screenshot_1" src="https://github.com/user-attachments/assets/ac6dab2b-d633-4d56-a6cc-14919263b5f0" />
+<img width="1365" height="723" alt="Screenshot_2" src="https://github.com/user-attachments/assets/bc0475d1-711b-4289-8c45-9ce1dc3183c2" />
+<img width="1365" height="725" alt="Screenshot_5" src="https://github.com/user-attachments/assets/53b47a59-0530-49bc-85c0-c5aeda8914df" />
+
